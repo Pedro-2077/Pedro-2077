@@ -29,8 +29,17 @@ Português: Desenvolvedor back-end Python. Construo APIs, automações e pipelin
 ## 📊 Stats and Activity
 
 <p align="center">
-  <img height="170" alt="Pedro-2077 GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Pedro-2077&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pedro-2077&layout=compact&theme=tokyonight&hide_border=true" />
+  <img alt="Profile details" src="https://raw.githubusercontent.com/Pedro-2077/Pedro-2077/main/profile-summary-card-output/radical/0-profile-details.svg" />
+</p>
+
+<p align="center">
+  <img alt="Top languages by repo" src="https://raw.githubusercontent.com/Pedro-2077/Pedro-2077/main/profile-summary-card-output/radical/1-repos-per-language.svg" />
+  <img alt="Top languages by commit" src="https://raw.githubusercontent.com/Pedro-2077/Pedro-2077/main/profile-summary-card-output/radical/2-most-commit-language.svg" />
+</p>
+
+<p align="center">
+  <img alt="Stats" src="https://raw.githubusercontent.com/Pedro-2077/Pedro-2077/main/profile-summary-card-output/radical/3-stats.svg" />
+  <img alt="Productive time" src="https://raw.githubusercontent.com/Pedro-2077/Pedro-2077/main/profile-summary-card-output/radical/4-productive-time.svg" />
 </p>
 
 <br>
