@@ -19,3 +19,13 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           USERNAME: ${{ github.repository_owner }}
+      - name: Recolor language charts
+        run: |
+          git pull --rebase origin main
+          for f in profile-summary-card-output/*/1-repos-per-language.svg profile-summary-card-output/*/2-most-commit-language.svg; do
+            sed -i -e 's/#3572A5/#FFD43B/g' -e 's/#663399/#2DD4BF/g' -e 's/#555555/#9CA3AF/g' "$f"
+          done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || (git commit -m "Recolor language charts" && git push)
